@@ -63,4 +63,30 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.soluxehr.com/es/contacto"/>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://www.soluxehr.com/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.soluxehr.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.soluxehr.com/es/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.soluxehr.com/privacy"/>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.soluxehr.com/es/privacidad</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.soluxehr.com/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.soluxehr.com/es/privacidad"/>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.soluxehr.com/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.soluxehr.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.soluxehr.com/es/terminos"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.soluxehr.com/terms"/>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.soluxehr.com/es/terminos</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.soluxehr.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.soluxehr.com/es/terminos"/>
+    <priority>0.4</priority>
+  </url>
 </urlset>

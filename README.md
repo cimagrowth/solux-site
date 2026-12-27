@@ -1,6 +1,6 @@
 # Solux — marketing site
 
-Ten pages — five bilingual pairs — zero build step. Static HTML/CSS/vanilla JS. The demo form is a
+Fourteen pages, seven bilingual pairs, zero build step. Static HTML/CSS/vanilla JS. The demo form is a
 GrowthOS embed, so there is no serverless function and nothing to configure.
 
 ```
@@ -14,6 +14,10 @@ features.html         All twelve modules, the AI layer, implementation
 funciones.html        Spanish features page
 contact.html          Book a demo (GrowthOS embedded form)
 contacto.html         Spanish demo request (same GrowthOS form)
+privacy.html          Privacy Policy (EN), served at /privacy
+privacidad.html       Spanish Privacy Policy, /es/privacidad
+terms.html            Terms of Service (EN), served at /terms
+terminos.html         Spanish Terms of Service, /es/terminos
 assets/styles.css     Base styling. Brand tokens live at the top in :root
 assets/styles-v2.css  v2 additions — link AFTER styles.css
 assets/site.js        Scroll reveal · audit-trace execute pass · screenshot fallback
@@ -75,9 +79,11 @@ results in both languages. Change the constant and the copy together.
 
 `index.html` (EN) and `es.html` (ES) are kept in sync. Every page has a nav
 language toggle and `hreflang` alternates; `sitemap.xml` lists every page with
-alternates. All five pairs are complete: index/es, capacity/capacidad,
-lab/laboratorio, features/funciones, contact/contacto. `vercel.json` rewrites
-`/es/capacidad`, `/es/laboratorio`, `/es/funciones` and `/es/contacto`.
+alternates. Marketing pairs: index/es, capacity/capacidad,
+lab/laboratorio, features/funciones, contact/contacto. Legal pairs:
+privacy/privacidad and terms/terminos. `vercel.json` rewrites
+`/es/capacidad`, `/es/laboratorio`, `/es/funciones`, `/es/contacto`,
+`/es/privacidad` and `/es/terminos`.
 
 ## Product screenshots
 
