@@ -46,6 +46,14 @@
     {
       "source": "/es/contacto",
       "destination": "/contacto"
+    },
+    {
+      "source": "/es/privacidad",
+      "destination": "/privacidad"
+    },
+    {
+      "source": "/es/terminos",
+      "destination": "/terminos"
     }
   ]
 }
